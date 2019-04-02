@@ -3,3 +3,4 @@
 * Settings
 * Screenshots
 * 3-rd party
+* Social apps
