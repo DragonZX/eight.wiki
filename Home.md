@@ -1,5 +1,5 @@
 # Dev & Usage docs for Eight project
-Developer Documentation
-Settings
-Screenshots
-3-rd party
+* Developer Documentation
+* Settings
+* Screenshots
+* 3-rd party
